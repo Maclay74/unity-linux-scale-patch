@@ -1,0 +1,58 @@
+# Build outputs
+bin/
+obj/
+build/
+out/
+dist/
+publish/
+
+# Compiled patch/helper artifacts
+*.dll
+*.pdb
+*.mdb
+*.exe
+*.deps.json
+*.runtimeconfig.json
+
+# Unity patched/original DLL backups
+*.orig
+*.bak
+*.backup
+*.patched
+*.patched.dll
+*.dnlib-*.orig
+*.helper-test.orig
+
+# Temporary patched Unity outputs
+UnityEditor.CoreModule.patched.dll
+UnityEditor.UIElementsModule.patched.dll
+
+# Logs
+*.log
+Editor.log
+
+# IDE/editor files
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Local machine config
+.env
+.env.*
+local.*
+*.local
+
+# NuGet / dotnet
+packages/
+.nuget/
+TestResults/
+coverage/
+*.nupkg
+*.snupkg
